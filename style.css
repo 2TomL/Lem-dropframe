@@ -1,9 +1,19 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: transparent;
+}
+
 .frame-group {
     position: fixed;
-    top: 0;
-    right: 0;
-    width: 100vw;
-    height: 300px;
+    top: -8px;
+    right: -8px;
+    width: calc(100vw + 16px);
+    height: 312px;
     pointer-events: none;
     z-index: 10002;
     transform: translateY(-100%);
@@ -50,10 +60,10 @@
 
 .frame-side {
     position: fixed;
-    top: 0;
-    right: 0;
-    width: 120px;
-    height: 100vh;
+    top: -8px;
+    right: -8px;
+    width: 136px;
+    height: calc(100vh + 16px);
     background: transparent;
     pointer-events: none;
     z-index: 9999;
